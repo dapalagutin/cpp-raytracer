@@ -1,0 +1,26 @@
+version: 1
+
+parameters:
+  allow_change: [
+    "include/*.h",
+    "src/*.h",
+    "src/*.cpp",
+    "../geometry/include/*.h",
+    "../geometry/src/*.cpp",
+    "../scene-reader/include/*.h",
+    "../scene-reader/src/*.cpp"
+  ]
+  lint_patterns: [
+    "**/*.h",
+    "**/*.cpp",
+    "../geometry/include/*.h",
+    "../geometry/src/*.cpp",
+    "../scene-reader/include/*.h",
+    "../scene-reader/src/*.cpp"
+  ]
+  tests: [
+    test_raytracer_asan, Asan,
+    test_raytracer_release, RelWithDebInfo
+  ]
+  timeout: 180.0
+  paths_whitelist: ["raytracing/tracer/tests"]

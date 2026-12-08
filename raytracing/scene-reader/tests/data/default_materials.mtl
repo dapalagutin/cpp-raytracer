@@ -1,0 +1,4 @@
+newmtl defaults
+
+newmtl partial
+Kd 0.25 0.5 0.75

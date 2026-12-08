@@ -1,0 +1,13 @@
+version: 1
+
+parameters:
+  allow_change: [
+    "include/*.h", "src/*.cpp",
+    "../geometry/include/*.h", "../geometry/src/*.cpp"
+  ]
+  lint_patterns: [
+    "include/*.h", "src/*.cpp",
+    "../geometry/include/*.h", "../geometry/src/*.cpp"
+  ]
+  tests: [test_raytracer_reader, Asan]
+  paths_whitelist: ["raytracing/scene-reader/tests"]
