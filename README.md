@@ -2,9 +2,11 @@
 
 A C++23 renderer that traces rays through OBJ/MTL scenes and writes the result as a PNG.
 
-![Crystal Gallery scene rendered with the ray tracer](raytracing/tracer/my_crystal_gallery.png)
+## Example render
 
-*Crystal Gallery, rendered at 960 × 720.*
+![Reflective spheres above a checkerboard floor](assets/checkerboard-spheres.jpg)
+
+[Crystal Gallery, 960 × 720](raytracing/tracer/my_crystal_gallery.png)
 
 ## Features
 
