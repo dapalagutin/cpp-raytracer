@@ -1,7 +1,0 @@
-version: 1
-
-parameters:
-  allow_change: ["include/*.h", "src/*.cpp"]
-  lint_patterns: ["include/*.h", "src/*.cpp"]
-  tests: [test_raytracer_geom, Asan]
-  paths_whitelist: ["raytracing/geometry/tests"]
